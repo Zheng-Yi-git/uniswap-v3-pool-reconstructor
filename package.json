@@ -1,0 +1,65 @@
+{
+  "name": "uniswap-v3-pool-reconstructor",
+  "version": "1.0.0",
+  "description": "Uniswap V3 Pool Data Reconstructor - Reconstruct Uniswap V3 pool data with multicall optimization support",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "clean": "rm -rf dist",
+    "rebuild": "npm run clean && npm run build",
+    "lint": "eslint src/**/*.ts",
+    "lint:fix": "eslint src/**/*.ts --fix",
+    "test": "echo \"No tests specified\" && exit 0",
+    "prebuild": "npm run clean"
+  },
+  "keywords": [
+    "uniswap",
+    "v3",
+    "pool",
+    "defi",
+    "ethereum",
+    "multicall",
+    "liquidity",
+    "tick",
+    "reconstructor"
+  ],
+  "author": "Yizheng",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/uniswap-v3-pool-reconstructor.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/uniswap-v3-pool-reconstructor/issues"
+  },
+  "homepage": "https://github.com/your-username/uniswap-v3-pool-reconstructor#readme",
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  },
+  "dependencies": {
+    "@uniswap/sdk-core": "^4.2.1",
+    "@uniswap/v3-sdk": "^3.10.0",
+    "ethers": "^5.8.0",
+    "ethers-multicall": "^0.2.3",
+    "jsbi": "^4.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.23",
+    "@typescript-eslint/eslint-plugin": "^6.21.0",
+    "@typescript-eslint/parser": "^6.21.0",
+    "eslint": "^8.57.1",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  },
+  "files": [
+    "dist/**/*",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}
